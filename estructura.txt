@@ -8,4 +8,5 @@ mi-repositorio/
     └── images/
         ├── logocea.png
         ├── logolsb.png
-        └── taller.png
+        ├── taller1.png
+        └── taller2.png
